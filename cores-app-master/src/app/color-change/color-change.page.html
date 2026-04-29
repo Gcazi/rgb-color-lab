@@ -1,0 +1,66 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Alterar Cores</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content 
+  [fullscreen]="true" 
+  class="ion-padding"
+  [style.--cor-fundo]="corFundoTela"
+>
+  <div class="controles">
+    <ion-item lines="none">
+      <ion-label slot="fixed">R</ion-label>
+      <ion-range 
+        min="0" 
+        max="255" 
+        [(ngModel)]="vermelho"
+        color="danger"
+      ></ion-range>
+    </ion-item>
+
+    <ion-item lines="none">
+      <ion-label slot="fixed">G</ion-label>
+      <ion-range 
+        min="0" 
+        max="255" 
+        [(ngModel)]="verde"
+        color="success"
+      ></ion-range>
+    </ion-item>
+
+    <ion-item lines="none">
+      <ion-label slot="fixed">B</ion-label>
+      <ion-range 
+        min="0" 
+        max="255" 
+        [(ngModel)]="azul"
+        color="primary"
+      ></ion-range>
+    </ion-item>
+  </div>
+
+  <div class="botoes">
+    <ion-button 
+      expand="block"
+      class="botao1"
+      [style.--cor-botao]="corDoBotao"
+      (click)="mudarCorBotao()"
+    >
+      Botão 1
+    </ion-button>
+
+    <ion-button 
+      expand="block"
+      color="tertiary"
+      (click)="mudarCorFundo()"
+    >
+      Botão 2
+    </ion-button>
+  </div>
+
+</ion-content>

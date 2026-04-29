@@ -1,0 +1,7 @@
+{
+  "name": "ProjetoFormadora",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

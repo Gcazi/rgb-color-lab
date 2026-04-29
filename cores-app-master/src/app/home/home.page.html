@@ -1,0 +1,24 @@
+<ion-header [translucent]="true">
+  <ion-toolbar color="primary">
+    <ion-title>Dados do Aluno</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true" class="ion-padding">
+  <ion-card>
+    <img alt="Foto do aluno" src="assets/sua-foto.jpeg" />
+    <ion-card-header>
+      <ion-card-title>Guilherme da Silva Casanova</ion-card-title>
+    </ion-card-header>
+    <ion-card-content>
+      <p><strong>Turma:</strong> ADS0301M</p>
+      <p><strong>Unidade:</strong> Campo Grande</p>
+      <p><strong>Turno:</strong> Matutino</p>
+      <p><strong>Palavra-chave:</strong> [Palavra fornecida pelo professor]</p>
+    </ion-card-content>
+  </ion-card>
+
+  <ion-button expand="block" color="secondary" routerLink="/color-change">
+    Ir para Tela de Cores
+  </ion-button>
+</ion-content>
